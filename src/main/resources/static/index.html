@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complexity Analyzer</title>
+<meta name="description" content="Time and space complexity of Java code, from a real AST. Loop bounds, recursion recurrences, allocation sizes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="name">Complexity Analyzer</span>
+  <span class="sub">Java &middot; AST based</span>
+  <a href="https://github.com/krishbuilds01/Complexity-Analyzer" target="_blank" rel="noopener">GitHub</a>
+</header>
+
+<main>
+  <section class="editor">
+    <div class="bar">
+      <select id="examples" aria-label="Examples">
+        <option value="">Examples</option>
+      </select>
+      <button id="analyze" type="button">Analyze</button>
+    </div>
+    <textarea id="code" spellcheck="false" aria-label="Java code"
+      placeholder="Paste a Java method or a full class"></textarea>
+  </section>
+
+  <section class="result" id="result" aria-live="polite">
+    <p class="hint">Paste Java code and hit Analyze. You get the time and space
+    complexity, the recurrence if it recurses, and the exact lines that decided it.</p>
+  </section>
+</main>
+
+<footer>
+  Static analysis over a JavaParser AST. Loop bounds and updates, known JDK call
+  costs, Master theorem for recursion, allocation sizes for space.
+  Unknown calls are flagged, not guessed.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
