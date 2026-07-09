@@ -3,7 +3,7 @@
 Paste Java code, get its time and space complexity — with the reasoning,
 line by line.
 
-**Live:** <!-- live-url --> (free tier, first load can take ~30s to wake)
+**Live:** https://complexity-analyzer-rr2k.onrender.com (free tier, first load can take ~30s to wake)
 
 Built with Spring Boot 3 and Java 21. The analysis runs on a real AST
 (JavaParser), not regex and not an LLM, so every verdict can be traced back
