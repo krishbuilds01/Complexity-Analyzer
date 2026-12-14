@@ -159,7 +159,6 @@ src/test/java/dev/krishnaa/complexity/
 ├── AnalyzerTest.java               engine behaviour
 └── AnalyzeControllerTest.java      API tests
 ```
-
 ## Known limits
 
 - **One size variable.** Everything scales with a single `n`; a loop over
